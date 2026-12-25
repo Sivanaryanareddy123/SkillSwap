@@ -1,0 +1,588 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="SkillSwap helps students exchange skills, learn together and grow together.">
+
+    <title>SkillSwap | Learn Together, Grow Together</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        <span>Skill</span>Swap<span class="dot">.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        ☰
+    </button>
+
+    <nav id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#skills">Explore Skills</a>
+        <a href="#how">How It Works</a>
+        <a href="#join" class="nav-cta">Join Community ↗</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            <span></span> LEARN. SHARE. GROW.
+        </div>
+
+        <h1>
+            Your skills are<br>
+            someone's <span>next big thing.</span>
+        </h1>
+
+        <p>
+            Discover new skills, share what you know, and connect
+            with students who believe that learning is better together.
+        </p>
+
+        <div class="hero-actions">
+
+            <a href="#skills" class="btn btn-primary">
+                Explore Skills <span>↗</span>
+            </a>
+
+            <a href="#join" class="btn btn-outline">
+                Share Your Skills
+            </a>
+
+        </div>
+
+        <div class="hero-note">
+            <span>👥</span>
+            <span>A community built on sharing knowledge</span>
+        </div>
+
+    </div>
+
+
+    <!-- HERO ILLUSTRATION -->
+    <div class="hero-art">
+
+        <div class="art-card art-one">
+
+            <div class="art-icon purple">💻</div>
+
+            <div>
+                <strong>Web Development</strong>
+                <small>Build something amazing</small>
+            </div>
+
+        </div>
+
+
+        <div class="art-card art-two">
+
+            <div class="art-icon orange">🎨</div>
+
+            <div>
+                <strong>Creative Design</strong>
+                <small>Turn ideas into visuals</small>
+            </div>
+
+        </div>
+
+
+        <div class="art-center">
+
+            <div class="circle circle-one"></div>
+            <div class="circle circle-two"></div>
+
+            <div class="center-icon">🔄</div>
+
+            <span>
+                SKILLS<br>
+                IN EXCHANGE
+            </span>
+
+        </div>
+
+
+        <div class="art-card art-three">
+
+            <div class="art-icon green">🎤</div>
+
+            <div>
+                <strong>Public Speaking</strong>
+                <small>Find your voice</small>
+            </div>
+
+        </div>
+
+        <div class="floating-star">✳</div>
+
+    </div>
+
+</section>
+
+
+<!-- STATS SECTION -->
+<section class="stats">
+
+    <div>
+        <strong>01</strong>
+        <span>Share what you know</span>
+    </div>
+
+    <div>
+        <strong>02</strong>
+        <span>Discover what you need</span>
+    </div>
+
+    <div>
+        <strong>03</strong>
+        <span>Learn from each other</span>
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section class="skills-section section" id="skills">
+
+    <div class="section-heading">
+
+        <div>
+
+            <div class="eyebrow">
+                EXPLORE & DISCOVER
+            </div>
+
+            <h2>
+                Find your next <span>skill.</span>
+            </h2>
+
+            <p>
+                There's always something new to learn.
+                Find a skill that inspires you.
+            </p>
+
+        </div>
+
+
+        <div class="search-box">
+
+            <span>🔍</span>
+
+            <input
+                type="search"
+                id="skillSearch"
+                placeholder="Search skills..."
+                aria-label="Search skills"
+            >
+
+        </div>
+
+    </div>
+
+
+    <!-- CATEGORY FILTERS -->
+    <div class="filters" id="filters">
+
+        <button class="filter active" data-category="All">
+            All Skills
+        </button>
+
+        <button class="filter" data-category="Technology">
+            Technology
+        </button>
+
+        <button class="filter" data-category="Creative">
+            Creative
+        </button>
+
+        <button class="filter" data-category="Communication">
+            Communication
+        </button>
+
+        <button class="filter" data-category="Business">
+            Business
+        </button>
+
+    </div>
+
+
+    <!-- SKILL CARDS -->
+    <div class="skills-grid" id="skillsGrid">
+
+
+        <!-- WEB DEVELOPMENT -->
+        <article class="skill-card" data-category="Technology">
+
+            <div class="skill-icon purple">💻</div>
+
+            <span class="category">TECHNOLOGY</span>
+
+            <h3>Web Development</h3>
+
+            <p>
+                Learn HTML, CSS and JavaScript to create
+                beautiful, interactive websites.
+            </p>
+
+            <a href="#join" class="learn-link">
+                I want to learn <span>↗</span>
+            </a>
+
+        </article>
+
+
+        <!-- GRAPHIC DESIGN -->
+        <article class="skill-card" data-category="Creative">
+
+            <div class="skill-icon pink">🎨</div>
+
+            <span class="category">CREATIVE</span>
+
+            <h3>Graphic Design</h3>
+
+            <p>
+                Explore colors, typography and visual
+                storytelling with creative tools.
+            </p>
+
+            <a href="#join" class="learn-link">
+                I want to learn <span>↗</span>
+            </a>
+
+        </article>
+
+
+        <!-- PUBLIC SPEAKING -->
+        <article class="skill-card" data-category="Communication">
+
+            <div class="skill-icon orange">🎤</div>
+
+            <span class="category">COMMUNICATION</span>
+
+            <h3>Public Speaking</h3>
+
+            <p>
+                Build confidence, communicate clearly
+                and present your ideas effectively.
+            </p>
+
+            <a href="#join" class="learn-link">
+                I want to learn <span>↗</span>
+            </a>
+
+        </article>
+
+
+        <!-- VIDEO EDITING -->
+        <article class="skill-card" data-category="Creative">
+
+            <div class="skill-icon blue">🎬</div>
+
+            <span class="category">CREATIVE</span>
+
+            <h3>Video Editing</h3>
+
+            <p>
+                Turn raw footage into engaging stories
+                using modern editing techniques.
+            </p>
+
+            <a href="#join" class="learn-link">
+                I want to learn <span>↗</span>
+            </a>
+
+        </article>
+
+
+        <!-- DIGITAL MARKETING -->
+        <article class="skill-card" data-category="Business">
+
+            <div class="skill-icon green">📈</div>
+
+            <span class="category">BUSINESS</span>
+
+            <h3>Digital Marketing</h3>
+
+            <p>
+                Understand social media, SEO and strategies
+                to grow an online presence.
+            </p>
+
+            <a href="#join" class="learn-link">
+                I want to learn <span>↗</span>
+            </a>
+
+        </article>
+
+
+        <!-- DATA ANALYSIS -->
+        <article class="skill-card" data-category="Technology">
+
+            <div class="skill-icon yellow">📊</div>
+
+            <span class="category">TECHNOLOGY</span>
+
+            <h3>Data Analysis</h3>
+
+            <p>
+                Learn to explore data, find useful insights
+                and make better decisions.
+            </p>
+
+            <a href="#join" class="learn-link">
+                I want to learn <span>↗</span>
+            </a>
+
+        </article>
+
+    </div>
+
+
+    <p id="noResults" class="no-results" hidden>
+        No skills found. Try another search.
+    </p>
+
+</section>
+
+
+<!-- HOW IT WORKS -->
+<section class="how-section section" id="how">
+
+    <div class="section-heading centered">
+
+        <div class="eyebrow">
+            SIMPLE AS 1, 2, 3
+        </div>
+
+        <h2>
+            How SkillSwap <span>works.</span>
+        </h2>
+
+        <p>
+            Learning something new doesn't have to be complicated.
+        </p>
+
+    </div>
+
+
+    <div class="steps-grid">
+
+
+        <div class="step-card">
+
+            <div class="step-number">01</div>
+
+            <div class="step-icon">👤</div>
+
+            <h3>Introduce Yourself</h3>
+
+            <p>
+                Tell the community what you already know
+                and what you'd love to learn.
+            </p>
+
+        </div>
+
+
+        <div class="step-card">
+
+            <div class="step-number">02</div>
+
+            <div class="step-icon">🔄</div>
+
+            <h3>Find Your Match</h3>
+
+            <p>
+                Discover students whose skills complement
+                your interests and goals.
+            </p>
+
+        </div>
+
+
+        <div class="step-card">
+
+            <div class="step-number">03</div>
+
+            <div class="step-icon">🚀</div>
+
+            <h3>Start Swapping</h3>
+
+            <p>
+                Share knowledge, learn together and grow
+                your skills along the way.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- JOIN SECTION -->
+<section class="join-section section" id="join">
+
+    <div class="join-info">
+
+        <div class="eyebrow">
+            YOUR TURN TO SHARE
+        </div>
+
+        <h2>
+            What can you <span>teach?</span>
+        </h2>
+
+        <p>
+            Everyone has something valuable to share.
+            Tell us what you can teach and what you want
+            to learn next.
+        </p>
+
+
+        <div class="join-benefit">
+            <span>✓</span>
+            Learn at your own pace
+        </div>
+
+        <div class="join-benefit">
+            <span>✓</span>
+            Exchange skills with students
+        </div>
+
+        <div class="join-benefit">
+            <span>✓</span>
+            Grow together, not alone
+        </div>
+
+    </div>
+
+
+    <!-- STUDENT SUBMISSION FORM -->
+    <form class="join-form" id="joinForm">
+
+        <h3>Join the SkillSwap community</h3>
+
+        <p>Start your learning journey today.</p>
+
+
+        <label for="name">
+            Your name
+        </label>
+
+        <input
+            id="name"
+            name="name"
+            type="text"
+            placeholder="Enter your full name"
+            required
+        >
+
+
+        <label for="teach">
+            A skill I can teach
+        </label>
+
+        <input
+            id="teach"
+            name="teach"
+            type="text"
+            placeholder="e.g. Java, Graphic Design"
+            required
+        >
+
+
+        <label for="learn">
+            A skill I want to learn
+        </label>
+
+        <input
+            id="learn"
+            name="learn"
+            type="text"
+            placeholder="e.g. Public Speaking"
+            required
+        >
+
+
+        <button class="btn btn-primary submit-btn" type="submit">
+            Join SkillSwap <span>↗</span>
+        </button>
+
+
+        <div
+            id="formMessage"
+            class="form-message"
+            role="status"
+            aria-live="polite"
+        ></div>
+
+
+        <small>
+            By joining, you're taking the first step
+            towards learning together.
+        </small>
+
+    </form>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <a href="#home" class="logo">
+        <span>Skill</span>Swap<span class="dot">.</span>
+    </a>
+
+    <p>
+        Sharing knowledge. Building connections. Growing together.
+    </p>
+
+    <div class="footer-links">
+
+        <a href="#home">Home</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#how">How It Works</a>
+
+        <a href="#join">Join Us</a>
+
+    </div>
+
+    <span>
+        © 2026 SkillSwap. Made for curious minds.
+    </span>
+
+</footer>
+
+
+<!-- LOCAL JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
